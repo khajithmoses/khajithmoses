@@ -1,46 +1,92 @@
 # Hi, I'm Khajith Moses 👋
 
-I'm a cybersecurity researcher focused on **lean SOC optimisation** and **incident response automation** — building practical, open-source tools for security teams that can't afford enterprise platforms.
+I'm a cybersecurity graduate with interests across **security operations, incident response, governance and risk, cloud security, and security analytics**.
+
+My work combines cybersecurity research with practical data analysis and reporting, including incident-response frameworks, Power BI dashboards, and an open Ireland-focused cybersecurity research dataset.
 
 ---
 
-## 🔐 What I'm Working On
+## 🚀 Featured Projects
 
-### [Lean SOC CIR Framework](https://github.com/khajithmoses/lean-soc-cir-framework)
-A lightweight, data-driven Cybersecurity Incident Response framework for lean SOCs.
+### 📊 [Cyber Incident Response Dashboard — Power BI](https://github.com/khajithmoses/ireland-cyber-incident-powerbi)
 
-- Weighted severity classification (SEV1–SEV3) using asset value, data sensitivity, user role, and alert timing
-- YAML-driven SLA escalation — customisable for SMEs, hospitals, and universities with no coding required
-- AI-hybrid queue prioritisation using IsolationForest anomaly detection
-- Compliance-ready documentation templates aligned to NIST SP 800-61 and ISO 27035
-- KPI benchmarking: MTTD ↓24.65% · MTTR ↓33.33% · Documentation rate ↑27.78%
+An interactive three-page Power BI project for analysing cyber incident response, risk, governance, and data integrity using an Ireland-focused 30-incident research dataset.
 
-> Free, transparent alternative to enterprise SOAR platforms like Splunk Phantom and Palo Alto Cortex XSOAR
+- Built data preparation and transformation workflows using **Power Query**
+- Developed context-aware KPIs and analytical measures using **DAX**
+- Analysed incident volumes, severity, detection time, response time, documentation, and post-incident reviews
+- Implemented dynamic **Field Parameters**, slicers, cross-filtering, and tooltips
+- Built dedicated reporting for governance, source traceability, and data integrity
+- Documented methodology, DAX logic, validation, findings, and limitations
+
+**Tools:** Power BI · Power Query · DAX · Data Analytics · Security Analytics
 
 ---
 
-## 📊 Ireland Cyber Incident Dataset
+### 🔐 [Lean SOC CIR Framework](https://github.com/khajithmoses/lean-soc-cir-framework)
 
-The first structured cybersecurity incident dataset with an Irish-first focus — 30 annotated incidents mapped to MITRE ATT&CK, designed for SOC optimisation, severity modelling, and IR research.
+A lightweight, data-driven cybersecurity incident response framework developed from my MSc research, focused on incident prioritisation and response processes for lean security teams.
+
+- Weighted severity classification using asset value, data sensitivity, user role, and alert timing
+- YAML-driven SLA escalation logic
+- AI-hybrid queue prioritisation using Isolation Forest anomaly detection
+- Incident-response documentation aligned with NIST SP 800-61 and ISO 27035
+- Evaluated using incident-response KPIs including MTTD, MTTR, and documentation performance
+
+**Tools:** Python · YAML · Scikit-learn · Pandas · Incident Response
+
+---
+
+### 🇮🇪 [Ireland Cyber Incident Dataset](https://www.kaggle.com/datasets/khajithmoses/ireland-cyber-incident-dataset)
+
+An Ireland-focused cybersecurity research dataset containing **30 annotated incident records**, developed during my MSc research and subsequently used for incident-response and Power BI analysis.
+
+The dataset supports research and demonstration work involving:
+
+- Incident severity analysis
+- Detection and response metrics
+- SOC prioritisation
+- Governance and documentation analysis
+- Cybersecurity data analytics
 
 [![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-blue)](https://www.kaggle.com/datasets/khajithmoses/ireland-cyber-incident-dataset)
 
 ---
 
-## 🛠 Skills & Tools
+## 🛠 Skills & Technologies
 
-**Security:** Incident Response · SOC Operations · Threat Detection · MITRE ATT&CK · NIST SP 800-61 · ISO 27035 · GDPR Compliance
+**Cybersecurity:**  
+Security Operations · Incident Response · Vulnerability Assessment · Cloud Security · IAM · MITRE ATT&CK · NIST CSF · NIST SP 800-61
 
-**Technical:** Python · YAML · Scikit-learn · Pandas · KPI Dashboarding
+**Governance & Risk:**  
+Risk Assessment · Control-Gap Analysis · Security Framework Alignment · GDPR Data Protection Analysis · NIS2 Research · Security Documentation
 
-**Platforms:** Wazuh · Microsoft Sentinel · Azure · AWS · TryHackMe
+**Data & Analytics:**  
+Power BI · Power Query · DAX · Pandas · Data Visualisation · KPI Development · Data Validation
+
+**Technical:**  
+Python · Java · Bash · SQL · Git · Docker · YAML
+
+**Security & Cloud Platforms:**  
+Rapid7 InsightVM · Sophos XDR · Intezer Analyze · Wazuh · Azure · AWS
+
+---
+
+## 🎓 Background
+
+**MSc Software Design with Cybersecurity**  
+Technological University of the Shannon (TUS), Athlone
+
+**Certified Ethical Hacker (CEH)** — EC-Council
+
+My current focus is building practical projects at the intersection of **cybersecurity, risk, incident response, and data analytics**.
 
 ---
 
 ## 📬 Get In Touch
 
-If you work in a lean SOC and want to give feedback on the framework, open an issue — real-world input makes it better.
+I'm open to opportunities across **Cybersecurity, SOC/Security Operations, GRC, Security Analytics, Cloud Security, and Data Analytics**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-khajithmoses-blue?logo=linkedin)](https://www.linkedin.com/in/khajithmoses)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-khajith--moses-blue?logo=linkedin)](https://www.linkedin.com/in/khajith-moses)
 [![Kaggle](https://img.shields.io/badge/Kaggle-khajithmoses-blue?logo=kaggle)](https://www.kaggle.com/khajithmoses)
 [![GitHub](https://img.shields.io/badge/GitHub-khajithmoses-black?logo=github)](https://github.com/khajithmoses)
